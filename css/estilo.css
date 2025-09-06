@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image:url("flamengo.jpg");
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 130px;
+    margin-top: 250px;
+}
+
+main {
+    background-color: #f00000ee;
+    padding: 25px 35px;
+    border-radius: 10px;
+    text-align: center;
+    border: #000000;
+       color: #ffffff;
+       width: 540px;
+       height: 230px;
+}
+
+h1, h2 {
+    color: #ffffff;
+}
+
+.btn, button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #750303;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn:hover, button:hover {
+    background: #000000;
+    color: #ffffff;
+}
